@@ -1,0 +1,7 @@
+Method,Edges,Directed,Undirected,Injury parents,Injury children,Injury undirected,SHD to OSEM
+"OSEM, CART",24,23,1,-,"TL, FI, RS",-,0
+"PC, Pearson",20,20,0,-,"FI, RS",-,18
+"PC, rank",19,19,0,-,"FI, RS",-,20
+"Gaussian BIC, values",30,24,6,-,"TI, FI, SQ, RS",-,17
+"Gaussian BIC, codes",26,25,1,-,"TL, FI, SQ, RS",-,4
+"Multinomial BIC, states",14,8,6,"RS, SL",TL,-,23

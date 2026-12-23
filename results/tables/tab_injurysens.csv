@@ -1,0 +1,15 @@
+Analysis,n,Edges,Injury parents,Class size,TL,FI,RS,SQ
+Unrestricted: main (CART),11470,24,-,2,0.000,0.000,0.000,0.000
+Unrestricted: quartile maps,11470,25,-,24,0.000,0.000,0.000,0.000
+Unrestricted: complete cases,10151,25,-,2,0.000,0.000,0.000,0.000
+Unrestricted: seed 1,11470,24,-,2,0.000,0.000,0.000,0.000
+Unrestricted: seed 2,11470,24,-,2,0.000,0.000,0.000,0.000
+Unrestricted: seed 3,11470,24,-,2,0.000,0.000,0.000,0.000
+Unrestricted: seed 4,11470,25,-,2,0.000,0.000,0.000,0.000
+Restricted: main (CART),11470,29,"TI, FI, RS, SL, HR, HY",2,"[0.106, 0.290]",0.329,-0.391,0.000
+Restricted: quartile maps,11470,29,"TI, TD, FI, RS, SL, HR, HY",100,"[-0.113, 0.219]","[0.126, 0.220]",-0.303,0.000
+Restricted: complete cases,10151,28,"TI, FI, RS, SL, HR, HY",6,"[0.099, 0.268]",0.296,-0.375,0.000
+Restricted: seed 1,11470,28,"TI, FI, RS, SL, HR, HY",1,0.106,0.343,-0.384,0.000
+Restricted: seed 2,11470,28,"TI, FI, RS, SL, HR, HY",1,0.107,0.343,-0.385,0.000
+Restricted: seed 3,11470,28,"TI, FI, RS, SL, HR, HY",1,0.107,0.341,-0.384,0.000
+Restricted: seed 4,11470,28,"TI, FI, RS, SL, HR, HY",6,"[0.105, 0.272]",0.310,-0.379,0.000

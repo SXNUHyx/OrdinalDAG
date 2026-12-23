@@ -1,0 +1,43 @@
+Truth,n,Method,SHD,TPR,FDR,Nbhd,Error,In set
+free,2000,"OSEM, CART",12.63,0.817,0.146,0.17,0.025,0.87
+free,2000,"OSEM, quantile",3.57,0.951,0.042,0.77,0.024,0.87
+free,2000,"Gaussian BIC, values",1.97,0.969,0.014,0.9,,
+free,2000,"Gaussian BIC, codes",13.4,0.801,0.133,0.1,,
+free,2000,"PC, Pearson",17.23,0.635,0.0,0.0,,
+free,2000,"PC, rank",16.53,0.638,0.002,0.0,,
+free,2000,"Multinomial BIC, states",23.97,0.386,0.0,0.0,,
+free,5000,"OSEM, CART",8.07,0.91,0.114,0.23,0.033,0.8
+free,5000,"OSEM, quantile",1.33,0.988,0.024,0.83,0.011,0.93
+free,5000,"Gaussian BIC, values",0.23,0.996,0.004,1.0,,
+free,5000,"Gaussian BIC, codes",8.63,0.894,0.129,0.17,,
+free,5000,"PC, Pearson",16.17,0.714,0.002,0.0,,
+free,5000,"PC, rank",15.23,0.714,0.006,0.0,,
+free,5000,"Multinomial BIC, states",23.83,0.426,0.0,0.0,,
+free,11470,"OSEM, CART",6.5,0.953,0.097,0.43,0.045,0.77
+free,11470,"OSEM, quantile",1.03,0.997,0.021,0.87,0.005,0.97
+free,11470,"Gaussian BIC, values",0.27,1.0,0.008,0.97,,
+free,11470,"Gaussian BIC, codes",7.93,0.935,0.154,0.3,,
+free,11470,"PC, Pearson",13.87,0.765,0.0,0.0,,
+free,11470,"PC, rank",12.73,0.779,0.0,0.0,,
+free,11470,"Multinomial BIC, states",21.07,0.515,0.015,0.0,,
+restricted,2000,"OSEM, CART",14.07,0.802,0.082,0.07,0.137,0.17
+restricted,2000,"OSEM, quantile",9.23,0.877,0.049,0.27,0.093,0.37
+restricted,2000,"Gaussian BIC, values",7.8,0.895,0.032,0.1,,
+restricted,2000,"Gaussian BIC, codes",13.13,0.822,0.055,0.07,,
+restricted,2000,"PC, Pearson",21.47,0.543,0.0,0.0,,
+restricted,2000,"PC, rank",21.3,0.541,0.0,0.0,,
+restricted,2000,"Multinomial BIC, states",27.0,0.318,0.0,0.0,,
+restricted,5000,"OSEM, CART",9.17,0.899,0.046,0.47,0.077,0.57
+restricted,5000,"OSEM, quantile",5.0,0.944,0.019,0.6,0.043,0.63
+restricted,5000,"Gaussian BIC, values",4.4,0.948,0.009,0.73,,
+restricted,5000,"Gaussian BIC, codes",10.23,0.91,0.062,0.27,,
+restricted,5000,"PC, Pearson",20.93,0.591,0.0,0.0,,
+restricted,5000,"PC, rank",20.47,0.591,0.0,0.0,,
+restricted,5000,"Multinomial BIC, states",26.5,0.359,0.0,0.0,,
+restricted,11470,"OSEM, CART",5.93,0.932,0.028,0.57,0.035,0.7
+restricted,11470,"OSEM, quantile",3.53,0.961,0.009,0.87,0.027,0.87
+restricted,11470,"Gaussian BIC, values",2.9,0.97,0.001,0.93,,
+restricted,11470,"Gaussian BIC, codes",9.2,0.951,0.073,0.43,,
+restricted,11470,"PC, Pearson",18.87,0.655,0.005,0.0,,
+restricted,11470,"PC, rank",18.83,0.655,0.003,0.0,,
+restricted,11470,"Multinomial BIC, states",23.43,0.443,0.0,0.0,,

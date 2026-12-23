@@ -1,0 +1,17 @@
+h,Method,SHD n=500,Exact n=500,FDR n=500,Error n=500,SHD n=2000,Exact n=2000,FDR n=2000,Error n=2000
+identity,"OSEM, CART",0.72,0.7,0.024,0.08,0.3,0.88,0.014,0.036
+identity,"OSEM, quantile",0.66,0.76,0.028,0.05,0.42,0.8,0.02,0.039
+identity,"OSEM, width",1.22,0.48,0.049,0.122,0.62,0.62,0.045,0.043
+identity,"Gaussian BIC, codes",1.16,0.62,0.035,,3.24,0.26,0.139,
+identity,"Gaussian BIC, values",1.46,0.7,0.041,,0.44,0.88,0.019,
+identity,"PC, Pearson",0.58,0.6,0.003,,0.44,0.58,0.003,
+identity,"PC, rank",0.66,0.66,0.006,,0.6,0.52,0.01,
+identity,"Multinomial BIC, states",7.0,0.0,0.0,,7.0,0.0,0.0,
+exp,"OSEM, CART",1.94,0.34,0.075,0.164,0.6,0.78,0.024,0.06
+exp,"OSEM, quantile",1.02,0.64,0.033,0.076,0.36,0.9,0.013,0.038
+exp,"OSEM, width",6.54,0.0,0.181,0.278,4.94,0.0,0.156,0.261
+exp,"Gaussian BIC, codes",2.52,0.38,0.064,,3.42,0.22,0.138,
+exp,"Gaussian BIC, values",2.8,0.26,0.099,,2.86,0.24,0.14,
+exp,"PC, Pearson",2.96,0.04,0.058,,1.48,0.28,0.091,
+exp,"PC, rank",0.6,0.64,0.0,,0.28,0.72,0.0,
+exp,"Multinomial BIC, states",7.0,0.0,0.0,,7.0,0.0,0.0,

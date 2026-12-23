@@ -1,0 +1,7 @@
+@dataset{multimodal_sports_injury_2025,
+  title={Multimodal Sports Injury Prediction Dataset},
+  author={Anjali Bhegam et al.},
+  year={2025},
+  publisher={Kaggle},
+  url={https://www.kaggle.com/datasets/anjalibhegam/multimodal-sports-injury-dataset}
+}

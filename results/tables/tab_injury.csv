@@ -1,0 +1,9 @@
+Analysis,Source,Elements,Healthy min,Healthy max,Injured min,Injured max,Assoc healthy,Assoc injured,Boot injured lo,Boot injured hi,Rep ancestor freq,Partial corr
+unrestricted,TL,1,0.0,0.0,0.0,0.0,-0.165,0.255,-0.202,0.267,0.025,0.146
+unrestricted,FI,1,0.0,0.0,0.0,0.0,-0.311,0.403,0.0,0.368,0.025,0.293
+unrestricted,RS,1,0.0,0.0,0.0,0.0,0.39,-0.531,0.0,0.0,0.0,-0.41
+unrestricted,SQ,1,0.0,0.0,0.0,0.0,0.225,-0.313,0.0,0.0,0.0,-0.271
+restricted,TL,2,-0.451,-0.174,0.106,0.29,-0.165,0.255,-0.227,0.355,0.985,-0.001
+restricted,FI,1,-0.41,-0.41,0.329,0.329,-0.311,0.403,0.081,0.405,1.0,0.121
+restricted,RS,1,0.544,0.544,-0.391,-0.391,0.39,-0.531,-0.459,-0.326,1.0,-0.354
+restricted,SQ,1,0.0,0.0,0.0,0.0,0.225,-0.313,-0.261,0.098,0.37,-0.008

@@ -1,0 +1,6 @@
+Source,Parent set,Members,Ancestor,OCE healthy,OCE low risk,OCE injured,Boot freq,Injured 2.5%,Injured 97.5%,Athlete 2.5%,Athlete 97.5%
+TL,{},1,True,-0.174,0.068,0.106,0.865,0.088,0.124,0.088,0.121
+TL,{TI},1,True,-0.451,0.161,0.29,0.68,0.238,0.31,0.235,0.313
+FI,"{TI, TL, HY}",2,True,-0.41,0.081,0.329,0.09,0.305,0.35,0.3,0.376
+RS,"{TI, TD, TL, FI, SL, HR, HY, BT}",2,True,0.544,-0.153,-0.391,0.77,-0.427,-0.341,-0.42,-0.332
+SQ,"{RS, SL, HR, HY}",2,False,0.0,0.0,0.0,0.35,-0.062,0.0,-0.058,0.0
